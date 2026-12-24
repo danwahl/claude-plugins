@@ -4,9 +4,9 @@ Writing anti-patterns and their fixes. Each pattern is common in low-effort pros
 
 ## Mechanical contrasts
 
-"It's not X, it's Y", "The problem isn't X. It's Y.", "Not because X. Because Y."
+"It's not X, it's Y", "The problem isn't X. It's Y.", "Not because X. Because Y.", "Not X, but Y" ("Not young, but younger"), "Not X. Y." ("Not a moral mistake. A lapse in attention."), "Not because X, but because Y" ("Not because of the money, but because of what it meant").
 
-**Write instead**: State Y directly. The negation adds drama without information. Max one per piece.
+**Write instead**: State Y directly, or trust the reader to infer the contrast from context. The negation adds drama without information. Max one per piece, and only when the negated alternative is a real misreading the reader might otherwise make.
 
 ## Negative runway
 

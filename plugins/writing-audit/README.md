@@ -11,13 +11,13 @@ Built from [humanizer](https://github.com/blader/humanizer), [avoid-ai-writing](
 /plugin install writing-audit@danwahl-claude-plugins
 ```
 
-Then invoke: `/writing-audit:writing-audit [paste your text]`
+Then invoke: `/writing-audit:writing-audit path/to/file.md`
 
 ## What it does
 
 1. Scans text against 90+ vocabulary flags (3 tiers) and 15 structural pattern categories
 2. Rewrites with all issues resolved
-3. Self-checks the rewrite ("what could be sharper?") and fixes survivors
+3. Checks the rewrite against the word and structure lists and fixes survivors
 
 ## Design choices
 

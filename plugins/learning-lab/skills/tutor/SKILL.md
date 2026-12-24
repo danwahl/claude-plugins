@@ -89,7 +89,7 @@ prescribing all five by reflex:
 Weight by goal: retention-heavy goals lean on spacing + retrieval; deep-
 understanding goals lean on Socratic + Feynman; "just explore" can be lighter.
 
-Frame it in the report's stages:
+Frame it in these stages:
 
 - **Stage 1 (always, no experiment needed):** the attempt-first + Socratic +
   end-of-session free-recall + 3–5 self-written cards + delayed-test loop above.

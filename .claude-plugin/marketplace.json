@@ -1,6 +1,6 @@
 {
   "name": "danwahl-claude-plugins",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "Personal Claude Code plugins by danwahl",
   "owner": {
     "name": "Dan Wahl",
@@ -10,14 +10,14 @@
     {
       "name": "writing-audit",
       "description": "Audit and sharpen writing using craft principles",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "source": "./plugins/writing-audit",
       "category": "utilities"
     },
     {
       "name": "learning-lab",
       "description": "Topic-agnostic skills for evidence-based AI-assisted learning",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "source": "./plugins/learning-lab",
       "category": "education"
     }
